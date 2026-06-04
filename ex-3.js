@@ -12,3 +12,6 @@ const employees = [
 ];
 
 // Start coding here
+// Updating the Values on the Object in the Array
+employees[1].hobbies.push("Watching basketball");
+console.log(employees);

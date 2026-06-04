@@ -22,3 +22,6 @@ const employees = [
 ];
 
 // Start coding here
+// Removing the Value out of the Array
+let updateEmployees = employees.pop();
+console.log(employees);
